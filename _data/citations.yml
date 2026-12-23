@@ -1,8 +1,8 @@
 metadata:
-  citedby: 11187
+  citedby: 11225
   hindex: 24
   i10index: 28
-  last_updated: '2026-12-21'
+  last_updated: '2026-12-23'
   num_publications: 30
 papers:
   Il0-knUAAAAJ:-f6ydRqryjwC:
@@ -10,7 +10,7 @@ papers:
     title: SUPPLEMENTARY MATERIALS science. org/doi/10.1126/science. abl4290
     year: '2022'
   Il0-knUAAAAJ:0EnyYjriUFMC:
-    citations: 263
+    citations: 267
     title: Pan-cancer analysis of post-translational modifications reveals shared patterns of protein regulation
     year: '2023'
   Il0-knUAAAAJ:2osOgNQ5qMEC:
@@ -54,7 +54,7 @@ papers:
     title: "T. LappalainenGTEx Consortium, Cell type\u2013specific genetic regulation of gene expression across human tissues"
     year: Unknown Year
   Il0-knUAAAAJ:IWHjjKOFINEC:
-    citations: 6660
+    citations: 6679
     title: The GTEx Consortium atlas of genetic regulatory effects across human tissues
     year: '2020'
   Il0-knUAAAAJ:IjCSPb-OGe4C:
@@ -70,7 +70,7 @@ papers:
     title: The FDA-approved drug Alectinib compromises SARS-CoV-2 nucleocapsid phosphorylation and inhibits viral infection in vitro
     year: '2020'
   Il0-knUAAAAJ:LkGwnXOMwfcC:
-    citations: 467
+    citations: 468
     title: A proteogenomic portrait of lung squamous cell carcinoma
     year: '2021'
   Il0-knUAAAAJ:M3ejUd6NZC8C:
@@ -78,7 +78,7 @@ papers:
     title: Tamoxifen induces PI3K activation in uterine cancer
     year: '2025'
   Il0-knUAAAAJ:MXK_kJrjxJIC:
-    citations: 33
+    citations: 36
     title: Integrative analysis of lung adenocarcinoma across diverse ethnicities and exposures
     year: '2025'
   Il0-knUAAAAJ:QIV2ME_5wuYC:
@@ -86,7 +86,7 @@ papers:
     title: Pan-cancer proteogenomic analysis reveals functional mechanisms underlying DNA repair deficiencies
     year: '2022'
   Il0-knUAAAAJ:Se3iqnhoufwC:
-    citations: 218
+    citations: 219
     title: Molecular map of chronic lymphocytic leukemia and its impact on outcome
     year: '2022'
   Il0-knUAAAAJ:TQgYirikUcIC:
@@ -98,7 +98,7 @@ papers:
     title: 'SNPs2ChIP: Latent Factors of ChIP-seq to infer functions of non-coding SNPs'
     year: '2019'
   Il0-knUAAAAJ:ULOm3_A8WrAC:
-    citations: 490
+    citations: 491
     title: Single-nucleus cross-tissue molecular reference maps toward understanding disease gene function
     year: '2022'
   Il0-knUAAAAJ:UeHWp8X0CEIC:
@@ -122,7 +122,7 @@ papers:
     title: Proteomic-based stemness score measures oncogenic dedifferentiation and enables the identification of druggable targets
     year: '2025'
   Il0-knUAAAAJ:Y0pCki6q_DkC:
-    citations: 351
+    citations: 356
     title: Proteogenomic data and resources for pan-cancer analysis
     year: '2023'
   Il0-knUAAAAJ:YOwf2qJgpHMC:
@@ -138,7 +138,7 @@ papers:
     title: Single cell characterization of myeloma and its precursor conditions reveals transcriptional signatures of early tumorigenesis
     year: '2022'
   Il0-knUAAAAJ:Zph67rFs4hoC:
-    citations: 451
+    citations: 453
     title: Scaling computational genomics to millions of individuals with GPUs
     year: '2019'
   Il0-knUAAAAJ:_FxGoFyzp5QC:
@@ -158,7 +158,7 @@ papers:
     title: 'Systemic amyloidosis and kidney transplantation: an update'
     year: '2024'
   Il0-knUAAAAJ:dhFuZR0502QC:
-    citations: 102
+    citations: 103
     title: Host protein kinases required for SARS-CoV-2 nucleocapsid phosphorylation and viral replication
     year: '2022'
   Il0-knUAAAAJ:eQOLeE2rZwMC:
@@ -174,7 +174,7 @@ papers:
     title: "Light-chain (AL) amyloidosis for nephrologists\u2014treatment standard"
     year: '2025'
   Il0-knUAAAAJ:kNdYIx-mwKoC:
-    citations: 141
+    citations: 142
     title: Pan-cancer proteogenomics connects oncogenic drivers to functional states
     year: '2023'
   Il0-knUAAAAJ:mVmsd5A6BfQC:
